@@ -177,3 +177,4 @@ data/
 # Local operator credentials
 npm.env
 .env.bak*
+.scratch/ytdl-debug/*
