@@ -6,8 +6,8 @@ authors = [{ name = "TheSmileyDroid", email = "ghsilha@gmail.com" }]
 dependencies = [
     "aiohttp>=3.11",
     "aiosqlite>=0.22.1",
-    "davey>=0.1.7,<0.2",
-    "discord.py[voice]>=2.5.2",
+    "davey>=0.2.0,<0.3",
+    "discord.py[voice]>=2.7.1",
     "gtts>=2.5.4",
     "loguru>=0.7.3",
     "numpy>=2.4.0",
@@ -17,10 +17,10 @@ dependencies = [
     "python-dotenv>=1.1.0",
     "quart>=0.20.0",
     "quart-schema>=0.23.0",
-    "uvicorn[standard]>=0.34.3",
+    "uvicorn[standard]>=0.55.0",
     "yt-dlp>=2025.10.22",
     # yt-dlp loads this plugin through its entry point, never through an import.
-    "yt-dlp-ejs>=0.3.2",
+    "yt-dlp-ejs>=0.9.0",
 ]
 
 [dependency-groups]
